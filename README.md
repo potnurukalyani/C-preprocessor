@@ -1,2 +1,2 @@
 # C-preprocessor
-Design and implementation of a configurable logging and debugging system using C preprocessor directives
+Implemented a basic C preprocessor using C programming. It performs comment removal, header file inclusion, and macro substitution to generate an expanded `.i` source file. Developed using modular programming and Makefile.
